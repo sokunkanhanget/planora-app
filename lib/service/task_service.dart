@@ -1,3 +1,5 @@
+import 'package:planora/exception/plan_exception.dart';
+
 import '../model/task.dart';
 
 class TaskService {
@@ -13,8 +15,8 @@ class TaskService {
   }
 
   void addTask(Task task) {
-    if (task.name.trim().isEmpty) {
-      throw InventoryException('Product name and barcode are required');
+    if (task.name.trim().isEmpty || task.typeTask.isEmpty) {
+      throw PlanException('Task name and its type is needed');
     }
   }
 }

@@ -1,7 +1,7 @@
-class Exception implements Exception {
+class PlanException implements Exception {
   final String message;
 
-  InventoryException(this.message);
+  PlanException(this.message);
 
   @override
   String toString() => message;
