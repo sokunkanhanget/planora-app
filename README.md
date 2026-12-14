@@ -35,24 +35,6 @@ The project is currently in its early development stage.
 - Material Design
 - [UUID](https://pub.dev/packages/uuid) for unique task and category identifiers
 
-## Project Structure
-
-```text
-lib/
-├── main.dart              # Application entry point
-├── exception/
-│   └── plan_exception.dart
-├── model/
-│   ├── category.dart
-│   ├── task.dart
-│   └── typeTask.dart
-├── service/
-│   └── task_service.dart
-└── ui/                    # Planned and upcoming interface files
-test/
-└── widget_test.dart
-```
-
 ## Getting Started
 
 ### Prerequisites
