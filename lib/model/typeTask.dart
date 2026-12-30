@@ -1,2 +1,6 @@
 
-enum Typetask {high, meduim, low}
+enum TypeTask {
+  high, 
+  meduim, 
+  low
+}

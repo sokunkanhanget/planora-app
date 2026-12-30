@@ -70,13 +70,11 @@ test/
    git clone https://github.com/sokunkanhanget/planora-app.git
    cd planora-app
    ```
-
 2. Install dependencies:
 
    ```bash
    flutter pub get
    ```
-
 3. Run the app:
 
    ```bash
@@ -105,16 +103,3 @@ Platform support depends on your Flutter installation and target configuration.
 ## Development Status
 
 Planora is under active development. The current codebase contains the initial app entry point and domain models, while the complete user interface and data persistence are being built.
-
-## Contributing
-
-Contributions are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Make your changes and run the relevant tests.
-4. Open a pull request with a clear description of the update.
-
-## License
-
-License information has not been added yet.
